@@ -1,43 +1,40 @@
 {% extends 'base.html' %}
-
 {% set sec = content[section] if section is defined and section in content else none %}
+{% set imgmap = {'purpose':'keeper-portrait.jpg','training':'training-2.jpg','pathway':'young-keepers.jpg','culture':'community.jpg'} %}
+{% set eyebrowmap = {'purpose':'About','training':'Training','pathway':'The Pathway','culture':'The Culture'} %}
 
 {% block title %}{{ sec.title if sec else 'Contact' }} — Goalkeepers Corner{% endblock %}
 
 {% block content %}
-<section class="page-hero">
-  <div class="page-hero-container">
-    <h1>{{ sec.title if sec else 'Get in Touch' }}</h1>
+<section class="page-hero section-dark">
+  <div class="container">
+    <p class="eyebrow">{{ eyebrowmap[section] if section is defined and section in eyebrowmap else 'Get in Touch' }}</p>
+    <h1 class="display">{{ sec.title if sec else 'Get in Touch' }}</h1>
   </div>
 </section>
 
-<section class="section">
-  <div class="section-container page-content">
-    {% if sec %}
-    {{ sec.content_html | safe }}
-    {% else %}
-    <p class="lead">Ready to start your goalkeeping journey? We'd love to hear from you.</p>
-    <p>Goalkeepers Corner is based in Johannesburg, South Africa. Whether you're a parent looking for specialist coaching for your child, or a keeper ready to take the next step, get in touch.</p>
-    <p>
-      <strong>WhatsApp:</strong> <a href="https://wa.me/27817506298" target="_blank" rel="noopener">Message us</a><br>
-      <strong>Email:</strong> <a href="mailto:goalkeeperscornergc@gmail.com">goalkeeperscornergc@gmail.com</a>
-    </p>
-    {% endif %}
-  </div>
-</section>
+{% if sec %}
+<article class="article section-dark">
+  {{ sec.content_html | safe }}
+</article>
 
-{% if section == 'purpose' %}
-<section class="section section-dark">
-  <div class="section-container">
-    <div class="cta-banner">
-      <h2 class="cta-title">Ready to get started?</h2>
-      <p class="cta-text">Get in touch with Goalkeepers Corner to learn more about our programs.</p>
-      <div class="cta-buttons">
-        <a href="https://wa.me/27817506298" class="btn btn-green" target="_blank" rel="noopener">Message on WhatsApp</a>
-        <a href="/contact/" class="btn btn-secondary">Contact Us</a>
-      </div>
-    </div>
+<section class="band {{ 'flip' if section in ['training','culture'] else '' }} section-mid reveal">
+  <div class="band-media"><img src="/img/{{ imgmap[section] if section in imgmap else 'training-3.jpg' }}" alt="Goalkeepers Corner"></div>
+  <div class="band-body">
+    <p class="eyebrow">Join Us</p>
+    <h2>Take the next step</h2>
+    <p>Ready to train with Johannesburg's specialist goalkeeper community? Get in touch and let's talk about where you are and where you want to go.</p>
+    <p><a href="https://wa.me/27817506298" class="btn btn-dark btn-arrow" target="_blank" rel="noopener" style="margin-top:14px;">Message on WhatsApp</a></p>
   </div>
 </section>
+{% else %}
+<article class="article section-dark">
+  <p class="lead-2" style="font-size:1.25rem;color:var(--grey-2);">Ready to start your goalkeeping journey? We'd love to hear from you.</p>
+  <p>Goalkeepers Corner is based in Johannesburg, South Africa. Whether you're a parent looking for specialist coaching for your child, or a keeper ready to take the next step — get in touch.</p>
+  <h3>WhatsApp</h3>
+  <p><a href="https://wa.me/27817506298" target="_blank" rel="noopener" style="color:var(--pitch);">Message us directly →</a></p>
+  <h3>Email</h3>
+  <p><a href="mailto:goalkeeperscornergc@gmail.com" style="color:var(--pitch);">goalkeeperscornergc@gmail.com</a></p>
+</article>
 {% endif %}
 {% endblock %}

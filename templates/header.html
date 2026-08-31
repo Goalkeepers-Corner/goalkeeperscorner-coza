@@ -1,30 +1,14 @@
 <header class="site-header">
-  <nav class="nav-container">
-    <a class="nav-brand" href="/">
-      <span class="brand-text">Goalkeepers Corner</span>
-    </a>
-
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-      <span class="nav-toggle-bar"></span>
-      <span class="nav-toggle-bar"></span>
-      <span class="nav-toggle-bar"></span>
-    </button>
-
-    <div class="nav-links">
-      <a href="/about/" class="nav-link{% if page_id == 'about' %} active{% endif %}">About</a>
-      <a href="/training/" class="nav-link{% if page_id == 'training' %} active{% endif %}">Training</a>
-      <a href="/pathway/" class="nav-link{% if page_id == 'pathway' %} active{% endif %}">Pathway</a>
-      <a href="/culture/" class="nav-link{% if page_id == 'culture' %} active{% endif %}">Culture</a>
-      <a href="/contact/" class="nav-cta">Get in Touch</a>
-    </div>
+  <a class="brand" href="/">
+    <img src="/img/gc-logo.png" alt="Goalkeepers Corner">
+    <span class="brand-word">Goalkeepers Corner</span>
+  </a>
+  <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav class="nav">
+    <a href="/about/" class="{% if page_id=='about' %}active{% endif %}">About</a>
+    <a href="/training/" class="{% if page_id=='training' %}active{% endif %}">Training</a>
+    <a href="/pathway/" class="{% if page_id=='pathway' %}active{% endif %}">Pathway</a>
+    <a href="/culture/" class="{% if page_id=='culture' %}active{% endif %}">Culture</a>
+    <a href="https://wa.me/27817506298" class="nav-cta">Join Us</a>
   </nav>
 </header>
-
-<script>
-  document.querySelector('.nav-toggle').addEventListener('click', function() {
-    const links = document.querySelector('.nav-links');
-    const expanded = this.getAttribute('aria-expanded') === 'true';
-    this.setAttribute('aria-expanded', !expanded);
-    links.classList.toggle('open');
-  });
-</script>

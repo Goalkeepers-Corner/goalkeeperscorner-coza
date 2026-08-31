@@ -4,56 +4,38 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The GC Culture — Everyone Owns the Standard — Goalkeepers Corner</title>
-  <meta name="description" content="Goalkeepers Corner — A goalkeeper development community. Building thinking, confident, complete goalkeepers from grassroots to professional football.">
+  <meta name="description" content="Goalkeepers Corner — Johannesburg's specialist goalkeeper development community. We don't just train goalkeepers to play the position. We develop them to understand it.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/main.css">
 </head>
 <body>
   <header class="site-header">
-  <nav class="nav-container">
-    <a class="nav-brand" href="/">
-      <span class="brand-text">Goalkeepers Corner</span>
-    </a>
-
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-      <span class="nav-toggle-bar"></span>
-      <span class="nav-toggle-bar"></span>
-      <span class="nav-toggle-bar"></span>
-    </button>
-
-    <div class="nav-links">
-      <a href="/about/" class="nav-link">About</a>
-      <a href="/training/" class="nav-link">Training</a>
-      <a href="/pathway/" class="nav-link">Pathway</a>
-      <a href="/culture/" class="nav-link active">Culture</a>
-      <a href="/contact/" class="nav-cta">Get in Touch</a>
-    </div>
+  <a class="brand" href="/">
+    <img src="/img/gc-logo.png" alt="Goalkeepers Corner">
+    <span class="brand-word">Goalkeepers Corner</span>
+  </a>
+  <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav class="nav">
+    <a href="/about/" class="">About</a>
+    <a href="/training/" class="">Training</a>
+    <a href="/pathway/" class="">Pathway</a>
+    <a href="/culture/" class="active">Culture</a>
+    <a href="https://wa.me/27817506298" class="nav-cta">Join Us</a>
   </nav>
 </header>
-
-<script>
-  document.querySelector('.nav-toggle').addEventListener('click', function() {
-    const links = document.querySelector('.nav-links');
-    const expanded = this.getAttribute('aria-expanded') === 'true';
-    this.setAttribute('aria-expanded', !expanded);
-    links.classList.toggle('open');
-  });
-</script>
-
   <main>
-    
-<section class="page-hero">
-  <div class="page-hero-container">
-    <h1>The GC Culture — Everyone Owns the Standard</h1>
+<section class="page-hero section-dark">
+  <div class="container">
+    <p class="eyebrow">The Culture</p>
+    <h1 class="display">The GC Culture — Everyone Owns the Standard</h1>
   </div>
 </section>
 
-<section class="section">
-  <div class="section-container page-content">
-    
-    <p>The coach is not the only person responsible for identifying mistakes. Goalkeepers observe one another, understand the expected standard and hold each other accountable.</p>
+
+<article class="article section-dark">
+  <p>The coach is not the only person responsible for identifying mistakes. Goalkeepers observe one another, understand the expected standard and hold each other accountable.</p>
 <p><strong>The ultimate goal:</strong> the goalkeeper identifies and corrects their own mistakes without needing the coach to intervene.</p>
 <h2 id="the-gc-culture-loop">The GC Culture Loop</h2>
 <ol>
@@ -70,49 +52,62 @@
 <li><strong>"This is why."</strong> — understanding the cause</li>
 <li><strong>"This is what I'll do differently."</strong> — ownership &amp; growth</li>
 </ul>
-    
+</article>
+
+<section class="band flip section-mid reveal">
+  <div class="band-media"><img src="/img/community.jpg" alt="Goalkeepers Corner"></div>
+  <div class="band-body">
+    <p class="eyebrow">Join Us</p>
+    <h2>Take the next step</h2>
+    <p>Ready to train with Johannesburg's specialist goalkeeper community? Get in touch and let's talk about where you are and where you want to go.</p>
+    <p><a href="https://wa.me/27817506298" class="btn btn-dark btn-arrow" target="_blank" rel="noopener" style="margin-top:14px;">Message on WhatsApp</a></p>
   </div>
 </section>
 
-
-
-  </main>
-
+</main>
   <footer class="site-footer">
-  <div class="footer-container">
-    <div class="footer-grid">
-      <div class="footer-col">
-        <div class="footer-brand">
-          <span class="brand-text">Goalkeepers Corner</span>
-        </div>
-        <p class="footer-tagline">Cultivating Talent into Goalkeeping Excellence</p>
-        <p class="footer-location">Johannesburg, South Africa</p>
-      </div>
-
-      <div class="footer-col">
-        <h4 class="footer-heading">Explore</h4>
-        <ul class="footer-links">
-          <li><a href="/about/">About</a></li>
-          <li><a href="/training/">Training</a></li>
-          <li><a href="/pathway/">Pathway</a></li>
-          <li><a href="/culture/">Culture</a></li>
-          <li><a href="/contact/">Contact</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h4 class="footer-heading">Connect</h4>
-        <ul class="footer-links">
-          <li><a href="https://wa.me/27817506298" target="_blank" rel="noopener">WhatsApp</a></li>
-          <li><a href="mailto:goalkeeperscornergc@gmail.com">Email</a></li>
-        </ul>
-      </div>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="/img/gc-logo.png" alt="Goalkeepers Corner">
+      <p>A goalkeeper development community in Johannesburg. Building thinking, confident, complete goalkeepers — from grassroots to the professional game.</p>
     </div>
-
-    <div class="footer-bottom">
-      <p>&copy; 2026 Goalkeepers Corner. All rights reserved.</p>
+    <div class="footer-col">
+      <h5>Explore</h5>
+      <a href="/about/">About</a>
+      <a href="/training/">Training</a>
+      <a href="/pathway/">Pathway</a>
+      <a href="/culture/">Culture</a>
+    </div>
+    <div class="footer-col">
+      <h5>Connect</h5>
+      <a href="https://wa.me/27817506298" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="mailto:goalkeeperscornergc@gmail.com">Email</a>
+      <span style="color:var(--grey);font-size:.9rem;">Johannesburg, South Africa</span>
     </div>
   </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 Goalkeepers Corner. EST. 2024.</span>
+    <span>Cultivating talent into goalkeeping excellence.</span>
+  </div>
 </footer>
+
+  <script>
+    // sticky header state
+    const hdr = document.querySelector('.site-header');
+    const onScroll = () => hdr.classList.toggle('scrolled', window.scrollY > 40);
+    onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+    // mobile nav
+    const burger = document.querySelector('.burger');
+    const nav = document.querySelector('.nav');
+    burger.addEventListener('click', () => nav.classList.toggle('open'));
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+
+    // reveal on scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold: 0.12});
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
 </body>
 </html>
