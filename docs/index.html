@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Goalkeepers Corner — A Goalkeeper Development Community</title>
+  <meta name="description" content="Goalkeepers Corner — A goalkeeper development community. Building thinking, confident, complete goalkeepers from grassroots to professional football.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <header class="site-header">
+  <nav class="nav-container">
+    <a class="nav-brand" href="/">
+      <span class="brand-text">Goalkeepers Corner</span>
+    </a>
+
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+
+    <div class="nav-links">
+      <a href="/about/" class="nav-link">About</a>
+      <a href="/training/" class="nav-link">Training</a>
+      <a href="/pathway/" class="nav-link">Pathway</a>
+      <a href="/culture/" class="nav-link">Culture</a>
+      <a href="/contact/" class="nav-cta">Get in Touch</a>
+    </div>
+  </nav>
+</header>
+
+<script>
+  document.querySelector('.nav-toggle').addEventListener('click', function() {
+    const links = document.querySelector('.nav-links');
+    const expanded = this.getAttribute('aria-expanded') === 'true';
+    this.setAttribute('aria-expanded', !expanded);
+    links.classList.toggle('open');
+  });
+</script>
+
+  <main>
+    
+<section class="hero">
+  <div class="hero-container">
+    <p class="hero-label">Johannesburg, South Africa</p>
+    <h1>Where Real Keepers Train</h1>
+    <p class="hero-sub">Goalkeepers Corner is a goalkeeper development community — building thinking, confident, complete goalkeepers from grassroots to professional football and beyond.</p>
+    <div class="hero-buttons">
+      <a href="/contact/" class="btn btn-primary">Start Your Journey</a>
+      <a href="/training/" class="btn btn-secondary">How We Train</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="section-container">
+    <div class="section-header">
+      <h2>Why Goalkeepers Corner?</h2>
+      <p class="section-subtitle">Too many young goalkeepers are not given the right foundations early enough. We exist to change this.</p>
+    </div>
+    <div class="pillars-grid">
+      <div class="pillar">
+        <div class="pillar-icon">🧤</div>
+        <h3 class="pillar-title">Specialist Coaching</h3>
+        <p class="pillar-text">Dedicated goalkeeper sessions with drills, techniques, and scenarios you won't get at regular team practice.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">🤝</div>
+        <h3 class="pillar-title">Keeper Community</h3>
+        <p class="pillar-text">Train alongside other goalkeepers who understand the position. Build friendships and push each other further.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">📈</div>
+        <h3 class="pillar-title">Real Development</h3>
+        <p class="pillar-text">From fundamentals to advanced technique — a clear pathway from where you are to where you want to be.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-container">
+    <div class="feature-row">
+      <div class="feature-content">
+        <h3>Our Core Belief</h3>
+        <p class="lead">"We don't just train goalkeepers to play the position. We develop them to understand the position."</p>
+        <p>A GC goalkeeper understands what they are doing, why they are doing it, when to do it, how to execute it — and what to do differently when it doesn't work.</p>
+        <a href="/about/" class="btn btn-outline">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="section-container">
+    <div class="section-header">
+      <h2>The GC Pathway</h2>
+      <p class="section-subtitle">A clear progression from first introduction to professional football.</p>
+    </div>
+    <div class="pathway-grid">
+      <div class="pathway-stage">
+        <div class="stage-number">1</div>
+        <h3 class="stage-title">Foundation</h3>
+        <p class="stage-age">Ages 7-9</p>
+        <p class="stage-theme">"Me & The Ball"</p>
+      </div>
+      <div class="pathway-stage">
+        <div class="stage-number">2</div>
+        <h3 class="stage-title">Development</h3>
+        <p class="stage-age">Ages 10-12</p>
+        <p class="stage-theme">"Me & The Game"</p>
+      </div>
+      <div class="pathway-stage">
+        <div class="stage-number">3</div>
+        <h3 class="stage-title">Performance</h3>
+        <p class="stage-age">Ages 13-15</p>
+        <p class="stage-theme">"Me & The Team"</p>
+      </div>
+      <div class="pathway-stage">
+        <div class="stage-number">4</div>
+        <h3 class="stage-title">Pre-Professional</h3>
+        <p class="stage-age">Ages 16-18</p>
+        <p class="stage-theme">"Me & The Professional Game"</p>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      <a href="/pathway/" class="btn btn-primary">Explore the Pathway</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-container">
+    <div class="cta-banner">
+      <h2 class="cta-title">Ready to level up your game?</h2>
+      <p class="cta-text">Join Goalkeepers Corner and train with Johannesburg's specialist goalkeeper coach.</p>
+      <div class="cta-buttons">
+        <a href="https://wa.me/27817506298" class="btn btn-green" target="_blank" rel="noopener">Message on WhatsApp</a>
+        <a href="/contact/" class="btn btn-secondary">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <span class="brand-text">Goalkeepers Corner</span>
+        </div>
+        <p class="footer-tagline">Cultivating Talent into Goalkeeping Excellence</p>
+        <p class="footer-location">Johannesburg, South Africa</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Explore</h4>
+        <ul class="footer-links">
+          <li><a href="/about/">About</a></li>
+          <li><a href="/training/">Training</a></li>
+          <li><a href="/pathway/">Pathway</a></li>
+          <li><a href="/culture/">Culture</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Connect</h4>
+        <ul class="footer-links">
+          <li><a href="https://wa.me/27817506298" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:goalkeeperscornergc@gmail.com">Email</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Goalkeepers Corner. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
