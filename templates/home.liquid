@@ -1,4 +1,4 @@
-{% extends 'base.html' %}
+{% layout 'base.liquid' %}
 {% block title %}Goalkeepers Corner — Where Real Keepers Train{% endblock %}
 
 {% block content %}
@@ -10,7 +10,7 @@
     <h1 class="display">Where Real <em>Keepers</em> Train</h1>
     <p class="hero-sub">We don't just train goalkeepers to play the position — we develop them to understand it. A specialist goalkeeper community for young keepers ready to take the position seriously.</p>
     <div class="hero-actions">
-      <a href="{{ contact.whatsapp }}" class="btn btn-solid btn-arrow" target="_blank" rel="noopener">Start the Journey</a>
+      <a href="{{ site.contact.whatsapp }}" class="btn btn-solid btn-arrow" target="_blank" rel="noopener">Start the Journey</a>
       <a href="/training/" class="btn btn-ghost">How We Train</a>
     </div>
   </div>
@@ -115,9 +115,9 @@
     <h2 class="display">Ready to take<br>the position seriously?</h2>
     <p>Whether you're a parent looking for specialist coaching for your child, or a keeper ready for the next step — this is where you start.</p>
     <div class="cta-actions">
-      <a href="{{ contact.whatsapp }}" class="btn btn-solid btn-arrow" target="_blank" rel="noopener">WhatsApp {{ contact.name }}</a>
+      <a href="{{ site.contact.whatsapp }}" class="btn btn-solid btn-arrow" target="_blank" rel="noopener">WhatsApp {{ site.contact.name }}</a>
     </div>
-    <p style="margin:18px auto 0;font-size:.95rem;">{{ contact.name }} · <a href="{{ contact.tel }}" style="color:var(--pitch);">{{ contact.phone }}</a></p>
+    <p style="margin:18px auto 0;font-size:.95rem;">{{ site.contact.name }} · <a href="{{ site.contact.tel }}" style="color:var(--pitch);">{{ site.contact.phone }}</a></p>
   </div>
 </section>
 {% endblock %}

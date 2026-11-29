@@ -11,9 +11,9 @@
   <link rel="stylesheet" href="/css/main.css">
 </head>
 <body>
-  {% include 'header.html' %}
+  {% render 'header.liquid' %}
   <main>{% block content %}{% endblock %}</main>
-  {% include 'footer.html' %}
+  {% render 'footer.liquid' %}
 
   <script>
     // sticky header state

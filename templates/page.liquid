@@ -1,0 +1,47 @@
+{% layout 'base.liquid' %}
+{%- comment %}page.* comes from the page's entry in site.json; content.* from the gkc-context Markdown named in site.json "content".{% endcomment %}
+{%- assign sec = content[page.section] %}
+
+{% block title %}{% if sec %}{{ sec.title }}{% else %}{{ page.title }}{% endif %} — Goalkeepers Corner{% endblock %}
+
+{% block content %}
+<section class="page-hero section-dark">
+  <div class="container">
+    <p class="eyebrow">{{ page.eyebrow }}</p>
+    <h1 class="display">{% if sec %}{{ sec.title }}{% else %}{{ page.heading }}{% endif %}</h1>
+  </div>
+</section>
+
+{% if sec %}
+<article class="article section-dark">
+  {{ sec.html | raw }}
+</article>
+
+<section class="band {% if page.flip %}flip{% endif %} section-mid reveal">
+  <div class="band-media"><img src="/img/{{ page.image | default: 'training-3.jpg' }}" alt="Goalkeepers Corner"></div>
+  <div class="band-body">
+    {% if page.id == 'camp' %}
+    <p class="eyebrow">Book a Place</p>
+    <h2>Secure your spot</h2>
+    <p>Message {{ site.contact.name }} on WhatsApp to book a place at the December camp and to arrange Midrand-area transport if you need it.</p>
+    {% else %}
+    <p class="eyebrow">Join Us</p>
+    <h2>Take the next step</h2>
+    <p>Ready to train with Johannesburg's specialist goalkeeper community? Get in touch with {{ site.contact.name }} and let's talk about where you are and where you want to go.</p>
+    {% endif %}
+    <p><a href="{{ site.contact.whatsapp }}" class="btn btn-dark btn-arrow" target="_blank" rel="noopener" style="margin-top:14px;">WhatsApp {{ site.contact.name }}</a></p>
+    <p style="font-size:.95rem;"><a href="{{ site.contact.tel }}" style="color:var(--pitch);">{{ site.contact.phone }}</a></p>
+  </div>
+</section>
+{% else %}
+<article class="article section-dark">
+  <p class="lead-2" style="font-size:1.25rem;color:var(--grey-2);">Ready to start your goalkeeping journey? We'd love to hear from you.</p>
+  <p>Goalkeepers Corner is based in Johannesburg, South Africa. Whether you're a parent looking for specialist coaching for your child, or a keeper ready to take the next step — get in touch.</p>
+  <h3>{{ site.contact.name }}</h3>
+  <p>WhatsApp or call {{ site.contact.name }} on <a href="{{ site.contact.tel }}" style="color:var(--pitch);">{{ site.contact.phone }}</a>.</p>
+  <p><a href="{{ site.contact.whatsapp }}" target="_blank" rel="noopener" style="color:var(--pitch);">Message {{ site.contact.name }} on WhatsApp →</a></p>
+  <h3>Email</h3>
+  <p><a href="mailto:{{ site.contact.email }}" style="color:var(--pitch);">goalkeeperscornergc@gmail.com</a></p>
+</article>
+{% endif %}
+{% endblock %}

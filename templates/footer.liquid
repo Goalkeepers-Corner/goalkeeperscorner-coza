@@ -6,23 +6,20 @@
     </div>
     <div class="footer-col">
       <h5>Explore</h5>
-      <a href="/about/">About</a>
-      <a href="/training/">Training</a>
-      <a href="/pathway/">Pathway</a>
-      <a href="/culture/">Culture</a>
-      <a href="/camp/">December Camp</a>
-      <a href="/contact/">Contact</a>
+{%- for item in site.footer_nav %}
+      <a href="{{ item.href }}">{{ item.label }}</a>
+{%- endfor %}
     </div>
     <div class="footer-col">
       <h5>Connect</h5>
-      <a href="{{ contact.whatsapp }}" target="_blank" rel="noopener">WhatsApp {{ contact.name }}</a>
-      <a href="{{ contact.tel }}">{{ contact.phone }}</a>
-      <a href="mailto:{{ contact.email }}">Email</a>
+      <a href="{{ site.contact.whatsapp }}" target="_blank" rel="noopener">WhatsApp {{ site.contact.name }}</a>
+      <a href="{{ site.contact.tel }}">{{ site.contact.phone }}</a>
+      <a href="mailto:{{ site.contact.email }}">Email</a>
       <span style="color:var(--grey);font-size:.9rem;">Johannesburg, South Africa</span>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>&copy; {{ now().year }} Goalkeepers Corner. EST. 2024.</span>
+    <span>&copy; {{ now.year }} Goalkeepers Corner. EST. 2024.</span>
     <span>Cultivating talent into goalkeeping excellence.</span>
   </div>
 </footer>

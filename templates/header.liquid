@@ -1,0 +1,13 @@
+<header class="site-header">
+  <a class="brand" href="/">
+    <img src="/img/gc-logo.png" alt="Goalkeepers Corner">
+    <span class="brand-word">Goalkeepers Corner</span>
+  </a>
+  <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav class="nav">
+{%- for item in site.nav %}
+    <a href="{{ item.href }}" class="{% if item.page == page.id %}active{% endif %}">{{ item.label }}</a>
+{%- endfor %}
+    <a href="{{ site.contact.whatsapp }}" class="nav-cta" target="_blank" rel="noopener">Join Us</a>
+  </nav>
+</header>

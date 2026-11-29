@@ -1,10 +1,4 @@
-# Python
-__pycache__/
-*.pyc
-.venv/
-venv/
-
 # OS
 .DS_Store
 
-# Local preview only — docs/ is the published output and MUST be committed
+# docs/ is the published site (built by gkc-node) and must be committed.

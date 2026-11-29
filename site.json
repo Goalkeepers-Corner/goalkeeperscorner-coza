@@ -1,0 +1,127 @@
+{
+  "contact": {
+    "name": "Coach Brad",
+    "phone": "+27 62 155 8227",
+    "tel": "tel:+27621558227",
+    "whatsapp": "https://wa.me/27621558227",
+    "email": "goalkeeperscornergc@gmail.com"
+  },
+  "nav": [
+    {
+      "label": "About",
+      "href": "/about/",
+      "page": "about"
+    },
+    {
+      "label": "Training",
+      "href": "/training/",
+      "page": "training"
+    },
+    {
+      "label": "Pathway",
+      "href": "/pathway/",
+      "page": "pathway"
+    },
+    {
+      "label": "Dec Camp",
+      "href": "/camp/",
+      "page": "camp"
+    },
+    {
+      "label": "Culture",
+      "href": "/culture/",
+      "page": "culture"
+    }
+  ],
+  "footer_nav": [
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Training",
+      "href": "/training/"
+    },
+    {
+      "label": "Pathway",
+      "href": "/pathway/"
+    },
+    {
+      "label": "Culture",
+      "href": "/culture/"
+    },
+    {
+      "label": "December Camp",
+      "href": "/camp/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
+  "content": {
+    "purpose": ".about/purpose.md",
+    "pathway": ".about/mental-models/keeper-development-pathway/model.md",
+    "culture": ".about/mental-models/the-gc-culture/model.md",
+    "complete_goalkeeper": ".about/mental-models/complete-goalkeeper/model.md",
+    "training": "training.md",
+    "camp": "camp.md"
+  },
+  "pages": [
+    {
+      "id": "home",
+      "output": "index.html",
+      "template": "home.liquid"
+    },
+    {
+      "id": "about",
+      "output": "about/index.html",
+      "template": "page.liquid",
+      "section": "purpose",
+      "eyebrow": "About",
+      "image": "keeper-portrait.jpg"
+    },
+    {
+      "id": "training",
+      "output": "training/index.html",
+      "template": "page.liquid",
+      "section": "training",
+      "eyebrow": "Training",
+      "image": "training-2.jpg",
+      "flip": true
+    },
+    {
+      "id": "pathway",
+      "output": "pathway/index.html",
+      "template": "page.liquid",
+      "section": "pathway",
+      "eyebrow": "The Pathway",
+      "image": "young-keepers.jpg"
+    },
+    {
+      "id": "culture",
+      "output": "culture/index.html",
+      "template": "page.liquid",
+      "section": "culture",
+      "eyebrow": "The Culture",
+      "image": "community.jpg",
+      "flip": true
+    },
+    {
+      "id": "camp",
+      "output": "camp/index.html",
+      "template": "page.liquid",
+      "section": "camp",
+      "eyebrow": "10–13 December 2026",
+      "image": "training-3.jpg"
+    },
+    {
+      "id": "contact",
+      "output": "contact/index.html",
+      "template": "page.liquid",
+      "title": "Contact",
+      "heading": "Get in Touch",
+      "eyebrow": "Get in Touch"
+    }
+  ]
+}
