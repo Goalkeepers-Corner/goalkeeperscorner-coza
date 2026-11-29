@@ -10,9 +10,20 @@
     <h1 class="display">Where Real <em>Keepers</em> Train</h1>
     <p class="hero-sub">We don't just train goalkeepers to play the position — we develop them to understand it. A specialist goalkeeper community for young keepers ready to take the position seriously.</p>
     <div class="hero-actions">
-      <a href="https://wa.me/27817506298" class="btn btn-solid btn-arrow" target="_blank" rel="noopener">Start the Journey</a>
+      <a href="{{ contact.whatsapp }}" class="btn btn-solid btn-arrow" target="_blank" rel="noopener">Start the Journey</a>
       <a href="/training/" class="btn btn-ghost">How We Train</a>
     </div>
+  </div>
+</section>
+
+<!-- DECEMBER CAMP PROMO -->
+<section class="band section-mid reveal">
+  <div class="band-media"><img src="/img/training-3.jpg" alt="Goalkeepers training at a Goalkeepers Corner camp"></div>
+  <div class="band-body">
+    <p class="eyebrow">December Camp · 10–13 Dec 2026</p>
+    <h2>Four days of goalkeeper development</h2>
+    <p>Structured training at Foundation, Development and Advanced level, guest coaches, competitive challenges, daily lunch and a closing awards celebration and braai. R2,200 per goalkeeper.</p>
+    <p><a href="/camp/" class="btn btn-dark btn-arrow" style="margin-top:14px;">Camp details</a></p>
   </div>
 </section>
 
@@ -104,8 +115,9 @@
     <h2 class="display">Ready to take<br>the position seriously?</h2>
     <p>Whether you're a parent looking for specialist coaching for your child, or a keeper ready for the next step — this is where you start.</p>
     <div class="cta-actions">
-      <a href="https://wa.me/27817506298" class="btn btn-solid btn-arrow" target="_blank" rel="noopener">Message us on WhatsApp</a>
+      <a href="{{ contact.whatsapp }}" class="btn btn-solid btn-arrow" target="_blank" rel="noopener">WhatsApp {{ contact.name }}</a>
     </div>
+    <p style="margin:18px auto 0;font-size:.95rem;">{{ contact.name }} · <a href="{{ contact.tel }}" style="color:var(--pitch);">{{ contact.phone }}</a></p>
   </div>
 </section>
 {% endblock %}

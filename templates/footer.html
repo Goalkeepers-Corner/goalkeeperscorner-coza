@@ -10,11 +10,14 @@
       <a href="/training/">Training</a>
       <a href="/pathway/">Pathway</a>
       <a href="/culture/">Culture</a>
+      <a href="/camp/">December Camp</a>
+      <a href="/contact/">Contact</a>
     </div>
     <div class="footer-col">
       <h5>Connect</h5>
-      <a href="https://wa.me/27817506298" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="mailto:goalkeeperscornergc@gmail.com">Email</a>
+      <a href="{{ contact.whatsapp }}" target="_blank" rel="noopener">WhatsApp {{ contact.name }}</a>
+      <a href="{{ contact.tel }}">{{ contact.phone }}</a>
+      <a href="mailto:{{ contact.email }}">Email</a>
       <span style="color:var(--grey);font-size:.9rem;">Johannesburg, South Africa</span>
     </div>
   </div>

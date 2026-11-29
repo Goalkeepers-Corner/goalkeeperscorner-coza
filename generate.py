@@ -34,6 +34,7 @@ CONTENT_PATHS = {
     "culture": CONTEXT_DIR / ".about" / "mental-models" / "the-gc-culture" / "model.md",
     "complete_goalkeeper": CONTEXT_DIR / ".about" / "mental-models" / "complete-goalkeeper" / "model.md",
     "training": CONTEXT_DIR / "training.md",
+    "camp": CONTEXT_DIR / "camp.md",
 }
 
 
@@ -116,6 +117,14 @@ def generate_site():
     # Global helpers available to all templates
     from datetime import datetime
     env.globals["now"] = lambda: datetime.now()
+    # Single contact point used by every CTA, the header, footer and contact page
+    env.globals["contact"] = {
+        "name": "Coach Brad",
+        "phone": "+27 62 155 8227",
+        "tel": "tel:+27621558227",
+        "whatsapp": "https://wa.me/27621558227",
+        "email": "goalkeeperscornergc@gmail.com",
+    }
 
     # Copy static assets first
     copy_static_assets()
@@ -127,6 +136,7 @@ def generate_site():
         {"template": "page.html", "output": "training/index.html", "data": {"content": content, "page_id": "training", "section": "training"}},
         {"template": "page.html", "output": "pathway/index.html", "data": {"content": content, "page_id": "pathway", "section": "pathway"}},
         {"template": "page.html", "output": "culture/index.html", "data": {"content": content, "page_id": "culture", "section": "culture"}},
+        {"template": "page.html", "output": "camp/index.html", "data": {"content": content, "page_id": "camp", "section": "camp"}},
         {"template": "page.html", "output": "contact/index.html", "data": {"content": content, "page_id": "contact"}},
     ]
 

@@ -1,7 +1,7 @@
 {% extends 'base.html' %}
 {% set sec = content[section] if section is defined and section in content else none %}
-{% set imgmap = {'purpose':'keeper-portrait.jpg','training':'training-2.jpg','pathway':'young-keepers.jpg','culture':'community.jpg'} %}
-{% set eyebrowmap = {'purpose':'About','training':'Training','pathway':'The Pathway','culture':'The Culture'} %}
+{% set imgmap = {'purpose':'keeper-portrait.jpg','training':'training-2.jpg','pathway':'young-keepers.jpg','culture':'community.jpg','camp':'training-3.jpg'} %}
+{% set eyebrowmap = {'purpose':'About','training':'Training','pathway':'The Pathway','culture':'The Culture','camp':'10–13 December 2026'} %}
 
 {% block title %}{{ sec.title if sec else 'Contact' }} — Goalkeepers Corner{% endblock %}
 
@@ -21,20 +21,28 @@
 <section class="band {{ 'flip' if section in ['training','culture'] else '' }} section-mid reveal">
   <div class="band-media"><img src="/img/{{ imgmap[section] if section in imgmap else 'training-3.jpg' }}" alt="Goalkeepers Corner"></div>
   <div class="band-body">
+    {% if section == 'camp' %}
+    <p class="eyebrow">Book a Place</p>
+    <h2>Secure your spot</h2>
+    <p>Message {{ contact.name }} on WhatsApp to book a place at the December camp and to arrange Midrand-area transport if you need it.</p>
+    {% else %}
     <p class="eyebrow">Join Us</p>
     <h2>Take the next step</h2>
-    <p>Ready to train with Johannesburg's specialist goalkeeper community? Get in touch and let's talk about where you are and where you want to go.</p>
-    <p><a href="https://wa.me/27817506298" class="btn btn-dark btn-arrow" target="_blank" rel="noopener" style="margin-top:14px;">Message on WhatsApp</a></p>
+    <p>Ready to train with Johannesburg's specialist goalkeeper community? Get in touch with {{ contact.name }} and let's talk about where you are and where you want to go.</p>
+    {% endif %}
+    <p><a href="{{ contact.whatsapp }}" class="btn btn-dark btn-arrow" target="_blank" rel="noopener" style="margin-top:14px;">WhatsApp {{ contact.name }}</a></p>
+    <p style="font-size:.95rem;"><a href="{{ contact.tel }}" style="color:var(--pitch);">{{ contact.phone }}</a></p>
   </div>
 </section>
 {% else %}
 <article class="article section-dark">
   <p class="lead-2" style="font-size:1.25rem;color:var(--grey-2);">Ready to start your goalkeeping journey? We'd love to hear from you.</p>
   <p>Goalkeepers Corner is based in Johannesburg, South Africa. Whether you're a parent looking for specialist coaching for your child, or a keeper ready to take the next step — get in touch.</p>
-  <h3>WhatsApp</h3>
-  <p><a href="https://wa.me/27817506298" target="_blank" rel="noopener" style="color:var(--pitch);">Message us directly →</a></p>
+  <h3>{{ contact.name }}</h3>
+  <p>WhatsApp or call {{ contact.name }} on <a href="{{ contact.tel }}" style="color:var(--pitch);">{{ contact.phone }}</a>.</p>
+  <p><a href="{{ contact.whatsapp }}" target="_blank" rel="noopener" style="color:var(--pitch);">Message {{ contact.name }} on WhatsApp →</a></p>
   <h3>Email</h3>
-  <p><a href="mailto:goalkeeperscornergc@gmail.com" style="color:var(--pitch);">goalkeeperscornergc@gmail.com</a></p>
+  <p><a href="mailto:{{ contact.email }}" style="color:var(--pitch);">goalkeeperscornergc@gmail.com</a></p>
 </article>
 {% endif %}
 {% endblock %}
