@@ -6,6 +6,7 @@
     "whatsapp": "https://wa.me/27621558227",
     "email": "goalkeeperscornergc@gmail.com"
   },
+  "visits_endpoint": "https://gkc-visits.goalkeeperscorner.workers.dev/e",
   "nav": [
     {
       "label": "About",
