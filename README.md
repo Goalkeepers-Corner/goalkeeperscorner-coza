@@ -50,6 +50,13 @@ python3 generate.py --clean --serve
 
 Then open http://localhost:8000 in your browser.
 
+To generate somewhere other than `docs/` (the GKC node's `preview_site` does this and
+compares the result with `docs/`):
+
+```bash
+python3 generate.py --clean --out /tmp/gkc-site
+```
+
 ## Requirements
 
 - Python 3.9+

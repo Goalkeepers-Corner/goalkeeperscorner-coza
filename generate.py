@@ -7,6 +7,7 @@ Usage:
     python3 generate.py              # generate site
     python3 generate.py --clean      # clean _site/ first
     python3 generate.py --serve      # generate and serve locally for preview
+    python3 generate.py --clean --out /tmp/site   # write somewhere other than docs/ (preview)
 
 The generator is idempotent — running it multiple times produces the same output.
 """
@@ -171,10 +172,15 @@ def serve_site():
 
 
 def main():
+    global OUTPUT_DIR
     parser = argparse.ArgumentParser(description="Generate the GKC static site")
     parser.add_argument("--clean", action="store_true", help="Clean output directory first")
     parser.add_argument("--serve", action="store_true", help="Serve locally after generation")
+    parser.add_argument("--out", help="Output directory (default: docs/). Used to preview without touching docs/")
     args = parser.parse_args()
+
+    if args.out:
+        OUTPUT_DIR = Path(args.out).resolve()
 
     if args.clean:
         clean_output()
