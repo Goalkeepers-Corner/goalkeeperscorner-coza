@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/main.css">
+  <meta name="gkc-site-version" content="c0917c9.f62adce.20261203">
 </head>
 <body>
   <header class="site-header">
@@ -154,6 +155,47 @@
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
     }, {threshold: 0.12});
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+  <script data-gkc-visits="https://gkc-visits.goalkeeperscorner.workers.dev/e">
+    // Visit counting (gkc-context site-visits/README.md): no cookies, no storage, nothing that
+    // identifies a person. Sends the page, referrer host, device class, language and site
+    // version, plus clicks on call, WhatsApp, email and outside links. Counts every visit: the
+    // events identify nobody, so Do Not Track / GPC do not switch it off (decision 2026-11-30).
+    (function () {
+      var s = document.currentScript, url = s && s.getAttribute('data-gkc-visits');
+      if (!url || !navigator.sendBeacon || !window.URL) return;
+      var meta = document.querySelector('meta[name="gkc-site-version"]');
+      var w = window.innerWidth || document.documentElement.clientWidth || 0;
+      var ref = '';
+      try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+      var base = {
+        path: location.pathname,
+        ref: ref,
+        device: w < 768 ? 'mobile' : (w < 1024 ? 'tablet' : 'desktop'),
+        lang: (navigator.language || '').split('-')[0],
+        site_version: meta ? meta.getAttribute('content') : '',
+        pv: (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : ''
+      };
+      var q = new URLSearchParams(location.search);
+      ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { var v = q.get(k); if (v) base[k] = v.slice(0, 64); });
+      function send(type, target) {
+        var e = { type: type };
+        for (var k in base) e[k] = base[k];
+        if (target) e.target = target;
+        try { navigator.sendBeacon(url, JSON.stringify(e)); } catch (x) {}
+      }
+      send('view');
+      document.addEventListener('click', function (ev) {
+        var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+        if (!a) return;
+        var u;
+        try { u = new URL(a.getAttribute('href'), location.href); } catch (x) { return; }
+        if (u.protocol === 'tel:') send('call_click', 'tel');
+        else if (u.protocol === 'mailto:') send('email_click', 'mailto');
+        else if (/^(wa\.me|(www|api|web|chat)\.whatsapp\.com|whatsapp\.com)$/.test(u.hostname)) send('whatsapp_click', u.hostname);
+        else if ((u.protocol === 'http:' || u.protocol === 'https:') && u.hostname !== location.hostname) send('outbound_click', u.hostname);
+      }, true);
+    })();
   </script>
 </body>
 </html>
