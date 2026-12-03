@@ -37,11 +37,11 @@
   <script data-gkc-visits="{{ site.visits_endpoint }}">
     // Visit counting (gkc-context site-visits/README.md): no cookies, no storage, nothing that
     // identifies a person. Sends the page, referrer host, device class, language and site
-    // version, plus clicks on call, WhatsApp, email and outside links. Off with Do Not Track / GPC.
+    // version, plus clicks on call, WhatsApp, email and outside links. Counts every visit: the
+    // events identify nobody, so Do Not Track / GPC do not switch it off (decision 2026-11-30).
     (function () {
       var s = document.currentScript, url = s && s.getAttribute('data-gkc-visits');
       if (!url || !navigator.sendBeacon || !window.URL) return;
-      if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl === true) return;
       var meta = document.querySelector('meta[name="gkc-site-version"]');
       var w = window.innerWidth || document.documentElement.clientWidth || 0;
       var ref = '';
